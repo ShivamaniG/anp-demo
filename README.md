@@ -1,4 +1,4 @@
-# Minimal A2A + ANP-Style Demo
+# ANP Demo
 
 This project shows two Python agents talking directly (peer-to-peer).
 
